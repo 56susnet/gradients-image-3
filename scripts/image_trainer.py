@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-kedua
+gradients-image-3
 """
 
 import argparse
